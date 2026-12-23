@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://bifolo.com/assets/brand/bifolo-icon-32-v3.png" height="14"/> [Bifolo](https://bifolo.com/mcp) - Official remote MCP server for translating uploaded text-based PDFs into English or Chinese while preserving layout, checking job status, and retrieving translated or bilingual PDF download links.
 
 
 <br />
